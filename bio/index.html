@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gabriel Lucas · Psicólogo | Links</title>
+<meta name="description" content="Gabriel Lucas, psicólogo (CRP 02/34626). Agende pelo WhatsApp: avaliação neuropsicológica, investigação de TEA e TDAH, reabilitação neuropsicológica e psicoterapia. Presencial e on-line.">
+<meta property="og:title" content="Gabriel Lucas · Psicólogo">
+<meta property="og:description" content="Traduzo a psicologia em conhecimento claro e prático para transformar a forma como você compreende a si mesmo.">
+<meta property="og:image" content="../assets/hero.jpg">
+<meta name="theme-color" content="#050b17">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+SC:wght@500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--noite:#050b17;--marinho:#0a1426;--ouro:#d8b978;--ouro-l:#ecd9ac;--ouro-d:#a98a4c;
+--creme:#f6f1e7;--nevoa:#a9b4cc;
+--serif:'Cormorant Garamond',Georgia,serif;--sc:'Cormorant SC',Georgia,serif;--sans:'Inter',system-ui,sans-serif;
+--ease:cubic-bezier(.22,.8,.24,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--noite)}
+body{font-family:var(--sans);color:var(--creme);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh;min-height:100dvh}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* fundo */
+.fundo{position:fixed;inset:0;z-index:0;overflow:hidden}
+.fundo video{position:absolute;left:50%;top:0;width:100%;height:100%;max-width:none;object-fit:cover;transform:translateX(-50%)}
+.veu{position:fixed;inset:0;z-index:1;background:
+ radial-gradient(ellipse at 50% 22%,rgba(5,11,23,.25),rgba(5,11,23,.72) 70%),
+ linear-gradient(180deg,rgba(5,11,23,.55) 0%,rgba(5,11,23,.35) 22%,rgba(5,11,23,.78) 48%,rgba(5,11,23,.94) 100%)}
+.moldura{position:fixed;inset:14px;border:1px solid rgba(216,185,120,.22);z-index:2;pointer-events:none}
+.canto{position:fixed;width:48px;height:48px;z-index:3;color:var(--ouro);opacity:.75;pointer-events:none}
+.canto.tl{top:6px;left:6px}.canto.tr{top:6px;right:6px;transform:scaleX(-1)}
+.canto.bl{bottom:6px;left:6px;transform:scaleY(-1)}.canto.br{bottom:6px;right:6px;transform:scale(-1)}
+
+/* coluna */
+main{position:relative;z-index:5;max-width:460px;margin:0 auto;padding:52px 22px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+
+/* perfil + selo */
+.perfil{position:relative;width:200px;height:200px;display:grid;place-items:center;animation:surge 1.4s var(--ease) both}
+.perfil .selo{position:absolute;inset:0;width:100%;height:100%;color:var(--ouro);animation:gira 60s linear infinite}
+.perfil .foto{width:116px;height:116px;border-radius:50%;padding:3px;background:linear-gradient(135deg,var(--ouro-l),var(--ouro) 50%,var(--ouro-d));box-shadow:0 10px 40px rgba(0,0,0,.55),0 0 0 6px rgba(5,11,23,.55)}
+.perfil .foto img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 14%;border:2px solid var(--noite)}
+
+h1{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;letter-spacing:-.01em;margin-top:14px;animation:sobe 1.2s var(--ease) .25s both}
+h1 em{font-style:italic;color:var(--ouro-l)}
+.crp{font-family:var(--sc);font-size:12px;letter-spacing:.3em;color:var(--ouro);margin-top:10px;animation:sobe 1.2s var(--ease) .35s both}
+.div{width:1px;height:30px;background:linear-gradient(180deg,transparent,var(--ouro),transparent);margin:16px 0;animation:surge 1.6s var(--ease) .45s both}
+.frase{font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.4;color:#ece0c3;max-width:370px;animation:sobe 1.2s var(--ease) .5s both;text-shadow:0 2px 14px rgba(5,11,23,.7)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px;animation:sobe 1.2s var(--ease) .6s both}
+.chips span{font-family:var(--sc);font-size:10.5px;letter-spacing:.14em;color:var(--ouro-l);border:1px solid rgba(216,185,120,.35);background:rgba(5,11,23,.45);padding:6px 11px;border-radius:30px}
+
+/* botões */
+.links{width:100%;display:flex;flex-direction:column;gap:12px;margin-top:30px}
+.lk{display:flex;align-items:center;gap:13px;width:100%;padding:14px 15px;text-align:left;border:1px solid rgba(216,185,120,.32);border-radius:4px;background:rgba(10,20,38,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:.35s var(--ease);opacity:0;animation:sobe .9s var(--ease) forwards;position:relative}
+.lk:nth-child(1){animation-delay:.7s}.lk:nth-child(2){animation-delay:.8s}.lk:nth-child(3){animation-delay:.9s}.lk:nth-child(4){animation-delay:1s}.lk:nth-child(5){animation-delay:1.1s}.lk:nth-child(6){animation-delay:1.2s}.lk:nth-child(7){animation-delay:1.3s}
+.lk:hover,.lk:focus-visible{border-color:var(--ouro);background:rgba(19,37,74,.72);transform:translateY(-2px);outline:none}
+.lk .ic{flex:0 0 40px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(216,185,120,.4);color:var(--ouro)}
+.lk .ic svg{width:19px;height:19px}
+.lk .tx{flex:1;min-width:0}
+.lk b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.15;color:var(--creme)}
+.lk small{display:block;font-size:12.5px;color:var(--nevoa);margin-top:3px;line-height:1.35}
+.lk .seta{flex:0 0 auto;color:var(--ouro);opacity:.7;font-size:18px;transition:.35s var(--ease)}
+.lk:hover .seta{transform:translateX(3px);opacity:1}
+.lk.destaque{background:linear-gradient(135deg,var(--ouro-l),var(--ouro) 50%,var(--ouro-d));border-color:var(--ouro-l);box-shadow:0 14px 36px rgba(216,185,120,.22)}
+.lk.destaque b{color:var(--noite);font-weight:600}
+.lk.destaque small{color:#2a2414}
+.lk.destaque .ic{background:var(--noite);border-color:var(--noite);color:var(--ouro)}
+.lk.destaque .ic svg{fill:currentColor}
+.lk.destaque .seta{color:var(--noite)}
+.lk.destaque::after{content:"";position:absolute;inset:-1px;border-radius:4px;border:1px solid var(--ouro);animation:pulso 2.6s ease-out 2s infinite;pointer-events:none}
+
+footer{margin-top:34px;font-size:11.5px;line-height:1.55;color:var(--nevoa);max-width:380px}
+footer .mono{width:44px;height:44px;color:var(--ouro);margin:0 auto 10px;display:block}
+footer p+p{margin-top:8px}
+footer b{color:var(--ouro-l);font-weight:500}
+
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,40px);opacity:0;z-index:120;background:var(--marinho);color:var(--creme);border:1px solid var(--ouro);padding:13px 20px;font-size:14px;transition:.5s var(--ease);pointer-events:none;width:max-content;max-width:88vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes surge{from{opacity:0}}
+@keyframes sobe{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes pulso{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.06,1.25);opacity:0}}
+@media(max-width:360px){main{padding:46px 22px 36px}h1{font-size:40px}.lk{padding:13px 14px;gap:12px}.lk b{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.lk{opacity:1}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.2 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.5-8.5z"/></symbol>
+ <symbol id="canto" viewBox="0 0 70 70"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M1 69V1h68"/><path d="M9 46V9h37"/><path d="M9 9l14 14"/></g><circle cx="9" cy="9" r="2.2" fill="currentColor"/><circle cx="23" cy="23" r="1.4" fill="currentColor"/></symbol>
+ <symbol id="selo" viewBox="0 0 200 200">
+  <defs><path id="anel" d="M100 100 m-76 0 a76 76 0 1 1 152 0 a76 76 0 1 1 -152 0"/></defs>
+  <circle cx="100" cy="100" r="97" fill="none" stroke="currentColor" stroke-width=".8" opacity=".6"/>
+  <circle cx="100" cy="100" r="62" fill="none" stroke="currentColor" stroke-width=".8"/>
+  <text font-family="Cormorant SC,serif" font-size="13.5" letter-spacing="4.6" fill="currentColor"><textPath href="#anel">PSICOLOGIA CLÍNICA ✦ NEUROPSICOLOGIA ✦ CRP 02/34626 ✦</textPath></text>
+ </symbol>
+ <symbol id="mono" viewBox="0 0 200 200"><text x="100" y="122" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="70" fill="currentColor">GL</text><path d="M70 138h60" stroke="currentColor" stroke-width=".8"/></symbol>
+</svg>
+
+<div class="fundo" aria-hidden="true"><video autoplay muted loop playsinline preload="auto" poster="../assets/bio-poster.jpg"><source src="../assets/bio.mp4" type="video/mp4"></video></div>
+<div class="veu"></div>
+<div class="moldura"></div>
+<svg class="canto tl"><use href="#canto"/></svg><svg class="canto tr"><use href="#canto"/></svg>
+<svg class="canto bl"><use href="#canto"/></svg><svg class="canto br"><use href="#canto"/></svg>
+
+<main>
+ <div class="perfil">
+  <svg class="selo" viewBox="0 0 200 200" aria-hidden="true"><use href="#selo"/></svg>
+  <div class="foto"><img src="../assets/hero.jpg" alt="Gabriel Lucas, psicólogo" width="116" height="116"></div>
+ </div>
+ <h1>Gabriel <em>Lucas</em></h1>
+ <span class="crp">Psicólogo · CRP 02/34626</span>
+ <i class="div"></i>
+ <p class="frase">Traduzo a psicologia em conhecimento claro e prático para transformar a forma como você compreende a si mesmo.</p>
+ <div class="chips"><span>Presencial</span><span>On-line</span><span>Todas as idades</span></div>
+
+ <nav class="links" aria-label="Links">
+  <a class="lk destaque js-wa" href="https://api.whatsapp.com/message/CSYNIVCQDVFOE1?autoload=1&amp;app_absent=0" data-msg="Olá, Gabriel! Vim pelo seu Instagram e gostaria de agendar um atendimento.">
+   <span class="ic"><svg viewBox="0 0 24 24"><use href="#wa"/></svg></span>
+   <span class="tx"><b>Agendar pelo WhatsApp</b><small>Presencial ou on-line · resposta pelo WhatsApp</small></span><span class="seta">→</span>
+  </a>
+  <a class="lk" href="../#s-avaliacao">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5a3 3 0 0 0-3 3 3 3 0 0 0-2 5.2A3 3 0 0 0 6 17a3 3 0 0 0 3 3.5c1.2 0 2-.6 3-1.5V5c-.7-1-1.7-1.5-3-1.5z"/><path d="M15 3.5a3 3 0 0 1 3 3 3 3 0 0 1 2 5.2A3 3 0 0 1 18 17a3 3 0 0 1-3 3.5c-1.2 0-2-.6-3-1.5"/><path d="M12 9h2.5M12 14h3"/></svg></span>
+   <span class="tx"><b>Avaliação neuropsicológica</b><small>Atenção, memória, aprendizagem</small></span><span class="seta">→</span>
+  </a>
+  <a class="lk" href="../#s-neuro">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h3.5a1.8 1.8 0 1 1 3.5 0H15v3.5a1.8 1.8 0 1 1 0 3.5V20H4z"/><path d="M15 9V4h5v5h-1.5a1.8 1.8 0 1 0-2 0z" opacity=".75"/></svg></span>
+   <span class="tx"><b>Investigação de TEA e TDAH</b><small>Crianças, adolescentes e adultos</small></span><span class="seta">→</span>
+  </a>
+  <a class="lk" href="../#s-reabilitacao">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18l5-5 4 3 8-9"/><path d="M15 7h5v5"/></svg></span>
+   <span class="tx"><b>Reabilitação neuropsicológica</b><small>Estratégias práticas para a rotina</small></span><span class="seta">→</span>
+  </a>
+  <a class="lk" href="../#s-terapia">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-4 4v-4H4z"/><path d="M12 12.5s-3-1.7-3-3.5a1.5 1.5 0 0 1 3-.4 1.5 1.5 0 0 1 3 .4c0 1.8-3 3.5-3 3.5z"/></svg></span>
+   <span class="tx"><b>Psicoterapia</b><small>Ansiedade, emoções, autoconhecimento</small></span><span class="seta">→</span>
+  </a>
+  <a class="lk" href="../">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5z"/></svg></span>
+   <span class="tx"><b>Conheça o site</b><small>Serviços, abordagem e dúvidas frequentes</small></span><span class="seta">→</span>
+  </a>
+  <a class="lk" href="https://www.instagram.com/psi.gabriellucas/" target="_blank" rel="noopener">
+   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></span>
+   <span class="tx"><b>Instagram</b><small>@psi.gabriellucas</small></span><span class="seta">→</span>
+  </a>
+ </nav>
+
+ <footer>
+  <svg class="mono" viewBox="0 0 200 200" aria-hidden="true"><use href="#mono"/></svg>
+  <p>Gabriel Lucas · Psicólogo · CRP 02/34626</p>
+  <p>Este espaço não oferece atendimento de urgência. Em sofrimento intenso ou pensando em tirar a própria vida, ligue <b>188 (CVV)</b>, gratuito e 24 horas, ou procure o <b>SAMU (192)</b>.</p>
+ </footer>
+</main>
+
+<div class="toast" id="toast">Mensagem copiada. É só colar no WhatsApp e enviar.</div>
+
+<script>
+const WA = 'https://api.whatsapp.com/message/CSYNIVCQDVFOE1?autoload=1&app_absent=0';
+const toast = document.getElementById('toast');
+function avisar(){ toast.classList.add('on'); setTimeout(()=>toast.classList.remove('on'), 3200); }
+document.addEventListener('click', e => {
+  const a = e.target.closest('.js-wa'); if(!a) return;
+  e.preventDefault();
+  const msg = a.dataset.msg;
+  if (msg && navigator.clipboard) { navigator.clipboard.writeText(msg).then(avisar).catch(()=>{}); }
+  setTimeout(()=>window.open(WA, '_blank', 'noopener'), msg ? 450 : 0);
+});
+</script>
+</body>
+</html>
