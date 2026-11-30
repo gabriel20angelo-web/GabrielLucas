@@ -1,14 +1,11 @@
-const WA = 'https://api.whatsapp.com/message/CSYNIVCQDVFOE1?autoload=1&app_absent=0';
 
 /* WhatsApp: copia a mensagem pronta e abre o link dele (o link de mensagem não aceita texto) */
 const toast = document.getElementById('toast');
 function avisar(){ if(!toast) return; toast.classList.add('on'); setTimeout(()=>toast.classList.remove('on'), 3200); }
 document.addEventListener('click', e => {
   const a = e.target.closest('.js-wa'); if(!a) return;
-  e.preventDefault();
   const msg = a.dataset.msg;
   if (msg && navigator.clipboard) { navigator.clipboard.writeText(msg).then(avisar).catch(()=>{}); }
-  setTimeout(()=>window.open(WA, '_blank', 'noopener'), msg ? 450 : 0);
 });
 
 /* nav sólida ao rolar */
@@ -75,7 +72,7 @@ function abrir(id){
   corpo.innerHTML = `<span class="sc">${s.sc}</span><h3>${s.t}</h3><p class="sub">${s.sub}</p>
     <h4>O que é</h4><p>${s.o}</p><h4>Para quem é indicado</h4><ul>${s.p.map(x=>`<li>${x}</li>`).join('')}</ul>
     <h4>O que você recebe</h4><p>${s.r}</p>
-    <a class="btn btn-ouro js-wa" href="#" data-msg="${s.msg}"><svg><use href="#wa"/></svg>Conversar sobre este serviço</a>`;
+    <a class="btn btn-ouro js-wa" href="https://api.whatsapp.com/message/CSYNIVCQDVFOE1?autoload=1&amp;app_absent=0" target="_blank" rel="noopener" data-msg="${s.msg}"><svg><use href="#wa"/></svg>Conversar sobre este serviço</a>`;
   modal.classList.add('aberto'); document.body.style.overflow='hidden';
 }
 function fechar(){ modal.classList.remove('aberto'); document.body.style.overflow=''; }
