@@ -16,6 +16,28 @@ const nav = document.getElementById('nav');
 const navOk = () => nav && nav.classList.toggle('solida', scrollY > 60);
 addEventListener('scroll', navOk, {passive:true}); navOk();
 
+/* A textura da capa se move enquanto está à vista. */
+const ceu = document.querySelector('.hero-ceu');
+if (ceu) {
+  const movimentoReduzido = matchMedia('(prefers-reduced-motion: reduce)');
+  let visivel = false;
+  function atualizarCeu() {
+    if (!visivel || document.hidden || movimentoReduzido.matches) {
+      ceu.pause();
+      return;
+    }
+    if (!ceu.hasAttribute('src')) ceu.src = ceu.dataset.src;
+    ceu.loop = true;
+    ceu.play().catch(() => {});
+  }
+  new IntersectionObserver(([entrada]) => {
+    visivel = entrada.isIntersecting;
+    atualizarCeu();
+  }).observe(ceu);
+  movimentoReduzido.addEventListener('change', atualizarCeu);
+  document.addEventListener('visibilitychange', atualizarCeu);
+}
+
 /* revelação */
 const io = new IntersectionObserver(es => es.forEach(x => { if(x.isIntersecting){ x.target.classList.add('on'); io.unobserve(x.target);} }), {threshold:.12});
 document.querySelectorAll('[data-rev]').forEach((el,i) => { el.style.transitionDelay = (i%4)*90+'ms'; io.observe(el); });
